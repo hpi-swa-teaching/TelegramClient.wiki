@@ -1,5 +1,3 @@
-## Installationsanleitung - Squeak Telegram Client
-
 ### TDLib Library neu kompilieren/ laden
 
 Anleitung unter: https://github.com/tdlib/td
