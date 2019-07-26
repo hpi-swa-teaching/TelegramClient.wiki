@@ -1,3 +1,7 @@
+### FFI in squeak installieren
+
+Anleitung unter: http://wiki.squeak.org/squeak/2426
+
 ### TDLib Library neu kompilieren/ laden
 
 Anleitung unter: https://github.com/tdlib/td
