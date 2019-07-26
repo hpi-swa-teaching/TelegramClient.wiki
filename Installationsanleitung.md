@@ -15,8 +15,14 @@ Anleitung unter: https://github.com/tdlib/td
 
 ### Debugger ausführen
 
-Vor dem ersten Ausführen im Workspace `Debug open.` ausführen
+`Debug open.` vor erstem Start ausführen.
 
 ### Telegram Client starten
 
-Im Workspace `Telegram debugNew.` ausführen.
+`Telegram create.` startet Telegram mit UI über FFI.
+
+`Telegram createPythonVersion.` startet Telegram mit Python Server.
+
+`Telegram createTelegram:` startet Telegram ohne UI. Man kann aussuchen welches Backend man verwenden will. 
+
+`Debug create.` cleart das Transcript und Debug Fenster und ruft Create auf.
