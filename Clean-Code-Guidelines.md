@@ -7,6 +7,7 @@
 
 ### Comments
 
+* Code should be self-documenting!
 * Avoid comments that restate the code  
 * Write comments for unusual implementation details
 
