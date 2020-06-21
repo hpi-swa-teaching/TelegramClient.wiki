@@ -28,7 +28,6 @@
 ### Instance Variables
 
 * only set and read instance variables by accessor methods
-* 
 
 ### Misc.
 
