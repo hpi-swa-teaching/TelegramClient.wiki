@@ -3,6 +3,7 @@
 * Choose descriptive names for objects, variables and methods  
 * Capitalize class names, global variables, pool dictionaries, and class variables  
 * Do not capitalize instance and temporary variables, parameters, and methods  
+* all Names should be in Camel-Case, Parameter-Names should start with `a` or `an` (e.g. `aChatListItem`)
 * Do not use hard-coded (magic) numbers in an expression
 
 ### Comments
@@ -17,9 +18,18 @@
 * Insert a dot at the end of a method if it is not a return statement  
 * Employ at least one blank before and after a binary selector  
 * Leave spaces around @  
-* Leave at least one blank before a left parenthesis and after a right parenthesis  
-* Leave at least one blank after but not before a comma, a semicolon, and a colon in a selector  
+* Leave one blank before a left parenthesis and after a right parenthesis  
+* Leave one blank after but not before a comma, a semicolon, and a colon in a selector  
 * Put zero or one argument messages on the same lines as their receiver  
 * For messages with two or more keywords put each keyword / argument pair on its own line, indented one tab  
 * Use a Cascade to send several messages to the same receiver
 * Only use parenthesis if necessary
+
+### Instance Variables
+
+* only set and read instance variables by accessor methods
+* 
+
+### Misc.
+
+* Use blocks instead of Symbols for methods like `aCollection do:` if possible
