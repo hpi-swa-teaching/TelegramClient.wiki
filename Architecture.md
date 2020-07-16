@@ -1,3 +1,3 @@
 # Architecture Overview
 INSERT IMAGE AND DESCRIPTION
-![Architectur](https://ibb.co/D9KWPXg)
+![Architecture](https://i.ibb.co/StvyDT7/architecture.png)
