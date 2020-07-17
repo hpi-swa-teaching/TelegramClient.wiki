@@ -1,3 +1,5 @@
+On order to archieve a consistent code style we set up this document to have a common understanding of how we write clean code:
+
 ### Naming
 
 * Choose descriptive names for objects, variables and methods  
