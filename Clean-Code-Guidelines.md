@@ -1,4 +1,4 @@
-On order to archieve a consistent code style we set up this document to have a common understanding of how we write clean code:
+In order to archive a consistent code style we set up this document to have a common understanding of how we write clean code:
 
 ### Naming
 
