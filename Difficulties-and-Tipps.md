@@ -1,6 +1,6 @@
 ## Here some tipps for the next group
 
-1. Github-Workflow
+1. **Github-Workflow**
 First of all you have to create an issue to each change. This is splitted into a feature request or a bug request. While creating the issue we provide a template with further instructions. You have the possibility to tag the issue or to assign somebody to this issue. After creating the issue you have to link a branch to it. The default branches _"development"_ and _"master"_ are protected. This means that you are only able to commit code to a feature (or bug)- Branch. Use this naming-convention: feature/GH-{issue-nr.} or bugfix/GH-{issue-nr.}.
 
 
