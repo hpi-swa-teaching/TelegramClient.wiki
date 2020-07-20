@@ -1,8 +1,5 @@
 ## Welcome to the TelegramClient wiki!
 
-If you want to use the TelegramClient have a look at our installation Instructions:
-
-
 
 ## For Developers
 
