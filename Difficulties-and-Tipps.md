@@ -12,4 +12,5 @@ After pushing your code to the specific branch and resolving your issue you will
 We explored automatically generating all messages which can be sent and received by tdlib via a C# project. Our progress can be seen [here](https://github.com/Mrnikbobjeff/TeleSqueakGenerator). Naming schemes still need to be adapted to comply with idiomatic squeak. We decided against including the code at that time as we had to setup initial concerns such as authorization. Now that this project gained some traction and more features future groups may decide there is worth in generating all classes.
 
 3. **Functionality under MacOS**
+
 We aimed for providing a stable Version of TelegramClient in Squeak for Ubuntu, Windows and MacOS, but had lots of diffuculties under MacOS and decided to not provide support for MacOS as we have limited resources available. The Problem with MacOS is that we could not integrate the TDLib into our project and had difficulties using FFI to access the Library. The Library also didn't get write access to the OS filesystem and could not create dynamically generated resources.
