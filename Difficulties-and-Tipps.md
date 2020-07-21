@@ -15,3 +15,7 @@ We explored automatically generating all messages which can be sent and received
 3. **Functionality under MacOS**
 
 We aimed for providing a stable Version of TelegramClient in Squeak for Ubuntu, Windows and MacOS, but had lots of diffuculties under MacOS and decided to not provide support for MacOS as we have limited resources available. The Problem with MacOS is that we could not integrate the TDLib into our project and had difficulties using FFI to access the Library. The Library also didn't get write access to the OS filesystem and could not create dynamically generated resources.
+
+4. **SAR File generation**
+
+Sar files may be generated manually, but it is advisable to build on our automatic release. TCTSarFileGenerator in the TelegramClient-Tests project is the culumination of our efforts. This may be used in the future to automatically generate sar files on every sprint release.
