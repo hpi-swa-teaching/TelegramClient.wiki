@@ -18,4 +18,4 @@ We aimed for providing a stable Version of TelegramClient in Squeak for Ubuntu, 
 
 4. **SAR File generation**
 
-Sar files may be generated manually, but it is advisable to build on our automatic release. TCTSarFileGenerator in the TelegramClient-Tests project is the culumination of our efforts. This may be used in the future to automatically generate sar files on every sprint release.
+Sar files may be generated manually, but it is advisable to build on our automatic release. TCTSarFileGenerator in the TelegramClient-Tests project is the culumination of our efforts. This may be used in the future to automatically generate sar files on every sprint release. It requires all platform binaries to be stored int the TDLib folder inside the Resource folder of the squeak image. The code is suboptimal but works.
