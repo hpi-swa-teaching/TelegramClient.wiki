@@ -1,1 +1,1 @@
-Small table with implemented features and short description maybe
+Small table with implemented features and short description. Also info on what could be added in future or improved about this.
