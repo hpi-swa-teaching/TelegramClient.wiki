@@ -23,7 +23,7 @@
     </tr>
     <tr>
       <td>Features</td>
-      <td>feature/fix</td>
+      <td>feature/bugfix</td>
       <td>Always branch off HEAD of Working</td>
     </tr>
   </tbody>
