@@ -26,11 +26,6 @@
       <td>feature/fix</td>
       <td>Always branch off HEAD of Working</td>
     </tr>
-    <tr>
-      <td>Hotfix</td>
-      <td>hotfix-*</td>
-      <td>Always branch off Stable</td>
-    </tr>
   </tbody>
 </table>
 
