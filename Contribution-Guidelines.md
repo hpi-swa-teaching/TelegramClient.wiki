@@ -101,15 +101,15 @@ Although likelihood will be less, during the lifespan of the bug development, th
 
 * Must branch from: `develop`
 * Must merge back into: `develop`
-* Branch naming convention: `fix/GH-<GH number>`
+* Branch naming convention: `bugfix/GH-<GH number>`
 
 #### Working with a fix branch
 
 If the branch does not exist yet, create the branch locally and then push to GitHub. A bug branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
 ```
-$ git checkout -b fix/GH-id develop                     // creates a local branch for the new bug
-$ git push origin fix/GH-id                            // makes the new bug remotely available
+$ git checkout -b bugfix/GH-id develop                     // creates a local branch for the new bug
+$ git push origin bugfix/GH-id                            // makes the new bug remotely available
 ```
 
 Periodically, changes made to `develop` (if any) should be merged back into your bug branch.
@@ -122,7 +122,7 @@ When development on the bug is complete, [the Lead] should merge changes into `d
 
 ```
 $ git checkout develop                               // change to the develop branch  
-$ git merge --no-ff fix/GH-id                          // makes sure to create a commit object during merge
+$ git merge --no-ff bugfix/GH-id                          // makes sure to create a commit object during merge
 $ git push origin develop                            // push merge changes
-$ git push origin :fix/GH-id                           // deletes the remote branch
+$ git push origin :bugfix/GH-id                           // deletes the remote branch
 ```
