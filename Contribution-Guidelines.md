@@ -89,6 +89,8 @@ $ git push origin develop                            // push merge changes
 $ git push origin :feature/GH-id                       // deletes the remote branch
 ```
 
+> Please merge via the CLI instead of merging via Squeak. Otherwise some git-files for the CI and other services will be lost.
+
 ### Fix Branches
 
 Fix branches differ from feature branches only semantically. Fix branches will be created when there is a bug on the develop branch that should be fixed and merged into the next deployment. For that reason, a bug branch typically will not last longer than one deployment cycle. Additionally, bug branches are used to explicitly track the difference between bug development and feature development. No matter when the bug branch will be finished, it will always be merged back into `develop`.
