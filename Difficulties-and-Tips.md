@@ -1,4 +1,4 @@
-## Here some tipps for the next group
+## Here some tips for the next group
 
 1. **Github-Workflow**
 
