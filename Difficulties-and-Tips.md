@@ -19,3 +19,9 @@ We aimed for providing a stable Version of TelegramClient in Squeak for Ubuntu, 
 4. **SAR File generation**
 
 Sar files may be generated manually, but it is advisable to build on our automatic release. TCTSarFileGenerator in the TelegramClient-Tests project is the culumination of our efforts. This may be used in the future to automatically generate sar files on every sprint release. It requires all platform binaries to be stored int the TDLib folder inside the Resource folder of the squeak image. The code is suboptimal but works.
+
+5. **Multithreading**
+In general you would use a seperate thread which runs in the background and received new messages from tdLib. FFI only supports one thread so, we had to use the `processor yield` function to switch between normal program execution and stopping the execution for a not noticeable amount of time to fetch new messages. This is not solved in a really clean way, but due to limited ressources we decided to keep it like this first and refactor it later, as it is not a real problem and does not really have a negative effect on the use-and feel.
+
+6. **Beware of Segfault**
+We spend a lot of time (30h+) with finding the problem that caused segfaults and setting up new Squeak images due to the fact that the segfault made the image unusable. This was because tdlib was still running when squeak was closed and did not close automatically. Right now tdlib will be closed when squeak closes, because all morphs seem to be closed, when squeak closes and so we avoid our image crashing. If you encounter segfault errors have a look, if you properly close the connection to tdlib (freeing tdlib client) before closing your squeak image.
