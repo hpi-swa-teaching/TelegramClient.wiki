@@ -4,6 +4,7 @@ TeleSqueak is a **Squeak-Client** for the widely used Telegram-Messenger. It aim
 *This Project is part of the "Softwaretechnik" Lecture 2020 at the Hasso Plattner Institute.*
 
 ## For Developers
+We put together some information to get stated easier with our repository and allow devs to dive into our code quicker:
 
 * [Architecture](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Architecture)
 * [Clean Code Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Clean-Code-Guidelines)
