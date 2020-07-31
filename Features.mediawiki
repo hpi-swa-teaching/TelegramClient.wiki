@@ -34,6 +34,11 @@ We have implemented the following features in *TeleSqueak* so far (for more deta
       <td>Receive push notifications</td>
       <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/16 #16]</td>
     </tr>
+<tr>
+      <td>🌍</td>
+      <td>Start Telegram via WorldMenu</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/168 #168]</td>
+    </tr>
     <tr>
       <td>🚶</td>
       <td>Logout</td>
