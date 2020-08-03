@@ -9,6 +9,6 @@ We put together some information to get stated easier with our repository and al
 * [Architecture](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Architecture)
 * [Clean Code Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Clean-Code-Guidelines)
 * [Contribution Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Contribution-Guidelines)
-* [Difficulties & Tipps](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Difficulties-and-Tipps)
+* [Difficulties & Tipps](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Difficulties-and-Tips)
 * [Setup Guide](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Setup-Guide)
 * [Understanding the CI](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Understanding-the-CI)
