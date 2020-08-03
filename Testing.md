@@ -10,3 +10,9 @@ Telegram uses serveral datacenters to manage their data. One of them is a datace
 We use the following specification:
 `phonenumber: '9996621234'`
 `authenticationcode: '22222'`
+
+### MockClient
+An other Option would be to create a Mockclient that mimicks interaction with tdlib. This would be much more resource efficient, but does not completly simulate a real environment. We reccomend using both Testdatacenter and MockClient
+
+### Testing the UI
+We currently are not testing the UI yet, this will be a task for the next Group. We focused on providing a well crafted Core to interact with, which is tested, and providing a minimal UI.
