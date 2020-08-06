@@ -2,7 +2,7 @@ Make sure you have the current version of Squeak installed.
 We provide to Options to Install the latest Version of TelegramClient for Squeak:
 
 ### Option 1
-Check our release page for an online installer in the form of a sar file.
+Check our [release page](https://github.com/hpi-swa-teaching/TelegramClient/releases) for an online installer in the form of a sar file.
 Then follow Step 2 and 5 from Option 2.
 
 ### Option 2
