@@ -9,6 +9,7 @@ Have a look at already implemented [Features](https://github.com/hpi-swa-teachin
 We put together some information to get stated easier with our repository and allow devs to dive into our code quicker:
 
 * [Architecture](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Architecture)
+* [About TDLib](https://github.com/hpi-swa-teaching/TelegramClient/wiki/TDLib)
 * [Clean Code Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Clean-Code-Guidelines)
 * [Contribution Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Contribution-Guidelines)
 * [Difficulties & Tipps](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Difficulties-and-Tips)
