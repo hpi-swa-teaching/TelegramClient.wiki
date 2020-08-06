@@ -14,3 +14,4 @@ We put together some information to get stated easier with our repository and al
 * [Difficulties & Tipps](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Difficulties-and-Tips)
 * [Setup Guide](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Setup-Guide)
 * [Understanding the CI](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Understanding-the-CI)
+* [Testing](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Testing)
