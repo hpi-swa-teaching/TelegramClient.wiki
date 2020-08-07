@@ -5,8 +5,8 @@ In order to archive a consistent code style we set up this document to have a co
 * Choose descriptive names for objects, variables and methods  
 * Capitalize class names, global variables, pool dictionaries, and class variables  
 * Do not capitalize instance and temporary variables, parameters, and methods  
-* all Names should be in Camel-Case, Parameter-Names should start with `a` or `an` (e.g. `aChatListItem`)
-* temporary variables don't use `a`
+* All Names should be in Camel-Case, Parameter-Names should start with `a` or `an` (e.g. `aChatListItem`)
+* Temporary variables don't use `a`
 * Do not use hard-coded (magic) numbers in an expression
 
 ### Comments
@@ -27,14 +27,14 @@ In order to archive a consistent code style we set up this document to have a co
 * For messages with two or more keywords put each keyword / argument pair on its own line, indented one tab  
 * Use a Cascade to send several messages to the same receiver
 * Only use parenthesis if necessary
-* for blocks do `objects do: [:anObject | anObject delete].`
+* For blocks do `objects do: [:anObject | anObject delete].`
 
 ### Instance Variables
 
-* only set and read instance variables by accessor methods
+* Only set and read instance variables by accessor methods
 * Accessor methods should have no other side effects, if you want side effects add an extra method, that calls the accessor and executes side effects
 
 ### Misc.
 
 * Use blocks instead of Symbols for methods like `aCollection do:`
-* always think about using `when:send:to:` for communication between core and UI
+* Always think about using `when:send:to:` for communication between core and UI
