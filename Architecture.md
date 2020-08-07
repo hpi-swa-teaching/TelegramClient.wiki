@@ -9,3 +9,11 @@ We focused on the separation of UI and core making the core reusable for a diffe
 ## OS-dependant Classes
 
 The only classes that depend on a specific operating system are the three Subclasses of `TCCFFIClient`: `TCCLinuxClient`, `TCCWindowsClient` and `TCCMacClient`. The FFIClient can be used to generate a fitting subclass. `TCCTeleClient` is used as an abstraction of the FFI-methods and to keep an active handle to the current FFIClient. `TCCTeleClient>>send` is called by the Core or any handlers to send calls to _TDLib_.
+
+## Handlers
+
+For separation of concerns we split different parts of the logic into different _Handlers_, which are maintained by `TCCCore`. `AuthHandler` is used to send and handle events while authenticating. For message sending and loading of chats we use the `ChatHandler`.
+
+## Data Classes
+
+Another important part of our architecture are the data classes which are used as an abstraction to JSON objects. When an event is received it is stored in a `TCCEvent` and for sending calls an instance of `TCCRequest` is created.
