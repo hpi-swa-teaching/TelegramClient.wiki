@@ -11,7 +11,7 @@ We have implemented the following features in the TelegramClient so far (for mor
   <tbody>
     <tr>
       <td>🔓</td>
-      <td>Authenticate yourself in TeleSqueak via Telegram</td>
+      <td>Authenticate yourself via Telegram</td>
       <td> [https://github.com/hpi-swa-teaching/TelegramClient/issues/14 #14] </td>
     </tr>
     <tr>
