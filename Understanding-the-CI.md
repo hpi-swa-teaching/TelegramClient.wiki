@@ -7,4 +7,5 @@ Our CI pipelines are split according to their responsibities:
 The Unit Testing pipeline and the Linter pipeline are required to pass before merging a pull request. We do not target the Squeak trunk as that proved too unreliable a target. We also only test on linux, as the Mac OS is not supported yet. See [Testing](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Testing) for further information.
 
 ### Release Pipeling
+Whenever you merge into the Developbranch (after finishing a feature) the trunk-release pipeline will generate a prerelease.
 Whenever you merge into the Masterbranch (i.e. after a successful sprint) the Release pipeline will generate a new release which can be found [here](https://github.com/hpi-swa-teaching/TelegramClient/releases).
