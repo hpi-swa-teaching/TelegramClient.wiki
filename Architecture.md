@@ -17,3 +17,6 @@ For separation of concerns we split different parts of the logic into different 
 ## Data Classes
 
 Another important part of our architecture are the data classes which are used as an abstraction to JSON objects. When an event is received it is stored in a `TCCEvent` and for sending calls an instance of `TCCRequest` is created.
+To store the most important objects of a messenger, we use TCCChat and TCCMessage data classes, which store all relevant attributes we currently support. These make dealing with chats and messages a lot easier especially the possibility to construct them directly from TDLib events. Chats are maintained in a `SortedCollection`-Subclass `TCCChats`, which keeps all chats in the order they are displayed. This Collection triggers events whenever it changes and is thereby good object to subscribe in the UI.
+
+Furthermore TCCNullChat represents a chat that is behind every other chat and TCCNullMessage is used in every chat to mark the last message, when there are no messages loaded yet. This makes working with cases such as empty chats easier and serves as an abstraction behind some parameter specifications from TDLib.
