@@ -22,7 +22,7 @@ In general you would use a seperate thread which runs in the background and rece
 6. **Beware of Segfault**
 We spent a lot of time with finding the problem that caused segfaults and setting up new Squeak images due to the fact that the segfault made the image unusable. This was because tdlib was still running when squeak was closed and did not close automatically. Right now tdlib will be closed when squeak closes, because all morphs seem to be closed, when squeak closes and so we avoid our image crashing. If you encounter segfault errors have a look, if you properly close the connection to tdlib (freeing tdlib client) before closing your squeak image.
 
-7 **Other errors we encountered a lot**
+7. **Other errors we encountered a lot**
 * `external module not found`: Your tdlib file might not be in the right place, look at `FFIClient>>moduleName` for the correct place. If it's there, it might not be downloaded completely or have the wrong name. Also try restarting Squeak. If none of that works try building the library yourself with infos from [here](https://tdlib.github.io/td/build.html) (programming language must be C).
 * **errors with `ExternalLibraryFunction` or other FFI-Classes**: Your FFI-Version might not be supported. If you installed FFI by Squeak starting configuration or by the wrong command look in our [setup guide](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Setup-Guide).
 * **Segfault when reopening the image**: Look at #6 and try deleting the current tdlib file. Now the image should open with some error message. Abandon it. Now you can safely put the tdlib back it it's place or download it again.
