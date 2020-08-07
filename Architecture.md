@@ -20,3 +20,9 @@ Another important part of our architecture are the data classes which are used a
 To store the most important objects of a messenger, we use TCCChat and TCCMessage data classes, which store all relevant attributes we currently support. These make dealing with chats and messages a lot easier especially the possibility to construct them directly from TDLib events. Chats are maintained in a `SortedCollection`-Subclass `TCCChats`, which keeps all chats in the order they are displayed. This collection triggers events whenever it changes and is thereby good object to subscribe in the UI.
 
 Furthermore TCCNullChat represents a chat that is behind every other chat and TCCNullMessage is used in every chat to mark the last message, when there are no messages loaded yet. This makes working with cases such as empty chats easier and serves as an abstraction behind some parameter specifications from TDLib.
+
+## UI-Architecture
+
+Whenever you create an new instance of `TCUTelegram` a `TCUAuthentication` is created to log you in. After you are logged in, or if your account has been logged in before the window closes and an instance of `TCUMain` is created, which is what you'll see most of the time. It comes with a `TCUHeaderBar` as well as a `TCUChatsList` and a `TCUChatWindow`. The chats list subscribes to events from `TCCChats` and redraws whenever the order of the chats changes. The chats window consists of a `TCUChatMessageList` which displays single messages in a chat (messages are stored in a collection in the chat data class in order). It always shows a fixed window of the messages in a chats which shifts on scrolling.
+
+Notification are created directly in `TCUMain` when new messages arrive.
