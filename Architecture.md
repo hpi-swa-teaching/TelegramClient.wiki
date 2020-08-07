@@ -3,4 +3,4 @@ We aimed a MVVM architecture, requiring that there are no references from models
 Our architecture consists of three main components: UI, core and the TelegramClient.
 
 Please take a look at our detailed architecture model:
-![Architecture](https://i.ibb.co/StvyDT7/architecture.png)
+![Architecture](files/architecture.png)
