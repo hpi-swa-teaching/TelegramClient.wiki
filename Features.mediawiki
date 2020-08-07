@@ -1,4 +1,4 @@
-We have implemented the following features in *TeleSqueak* so far (for more details have a look in the linked user story):
+We have implemented the following features in the TelegramClient so far (for more details have a look in the linked user story):
 
 <table>
   <thead>
