@@ -12,7 +12,7 @@ We use the following specification:
 `authenticationcode: '22222'`
 
 ### Mock-Client
-An other Option would be to create a Mock-Client that mimicks interaction with TDLib. This would be more resource efficient, but does not completely simulate a real environment. We decided to always test using telegram testing data center to verify our understanding of the TDLib interface. This turned out very useful in early stages but may be changed in further revisions of the project for faster testing.
+An other option would be to create a Mock-Client that mimicks interaction with TDLib. This would be more resource efficient, but does not completely simulate a real environment. We decided to always test using telegram testing data center to verify our understanding of the TDLib interface. This turned out very useful in early stages but may be changed in further revisions of the project for faster testing.
 
 ### Testing the UI
 We currently are not testing the UI yet, this will be a task for the next Group. We focused on providing a well crafted Core to interact with, which is tested, and provides a minimal UI. Also notice that the Core is completely independent from the UI and could be changed easily.
