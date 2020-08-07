@@ -13,6 +13,7 @@ We put together some information to get stated easier with our repository and al
 * [Clean Code Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Clean-Code-Guidelines)
 * [Contribution Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Contribution-Guidelines)
 * [Difficulties & Tipps](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Difficulties-and-Tips)
+* [Presentation Slides](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Presentation-Slides)
 * [Setup Guide](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Setup-Guide)
-* [Understanding the CI](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Understanding-the-CI)
 * [Testing](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Testing)
+* [Understanding the CI](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Understanding-the-CI)
