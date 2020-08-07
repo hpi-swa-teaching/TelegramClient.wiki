@@ -2,7 +2,7 @@ We have written several tests to ensure code quality and to detect possible infe
 
 ## Testing with Test Data Center by Telegram
 ### Motivation
-We use the so-called _TDLib_ (C-library) to communicate with Telegram. By using it we want to ensure that everything works correctly and we have unterstood the usage of the _TDLib_. This is why we want to test it. But because of authentication-reasons (MFA) we are not able to automate tests by using a normal telegram account. Instead, we use the Test Data Center provided by Telegram.
+We use the so-called _TDLib_ (C-library) to communicate with Telegram. By using it we want to ensure that everything works correctly and we have unterstood the usage of the _TDLib_. This is why we want to test it. But because of authentication-reasons (MFA) we are not able to automate tests by using a normal telegram account. Instead, we use the [Test Data Center](https://core.telegram.org/api/datacenter) provided by Telegram.
 
 ### Test Data Center
 Telegram uses serveral datacenters to manage their data. One of them is a datacenter which is used for development reasons. It accepts specific pairs of phone number and authentication code which will not change. With these codes you will be able to automate your tests.
