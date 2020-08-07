@@ -1,5 +1,5 @@
 ## Overview
-TDLib (Telegram Database Library) is a cross-platform, fully functional Telegram client. It is a C-Library which can be used in Squeak via FFI.
+[TDLib](https://core.telegram.org/tdlib) (Telegram Database Library) is a cross-platform, fully functional Telegram client. It is a C-Library which can be used in Squeak via FFI.
 
 In order to use and develop the TeleClient you have need the TDLib binaries in your squeak image. To download the binaries, please go ahead and build to binaries for your System.
 
