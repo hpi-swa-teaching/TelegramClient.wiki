@@ -18,3 +18,4 @@ We put together some information to get stated easier with our repository and al
 * [TDLib](https://github.com/hpi-swa-teaching/TelegramClient/wiki/TDLib)
 * [Testing](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Testing)
 * [Understanding the CI](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Understanding-the-CI)
+* [SWT 2021 Notes](https://github.com/hpi-swa-teaching/TelegramClient/wiki/SWT-Team-2020---Random)
