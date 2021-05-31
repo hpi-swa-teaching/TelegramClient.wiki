@@ -2,6 +2,7 @@
 - CI
 - Code Quality
 - Test-First
+- (Refactoring)
 
 - Pair Programming (as main practice)
 
