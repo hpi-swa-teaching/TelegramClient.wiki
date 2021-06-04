@@ -30,3 +30,24 @@
 ### Emojis:
 - font tabellen wieder entzerren (werden beim Import gesquashed)
 - TextMorphs mit Platzhaltern und ImageMorphs
+
+
+### Dynamisches Nachladen von Daten
+- Datenklassen kennen core noch nicht, müssen aber Daten nachladen (Chat Members nachladen, Senders nachladen in Chat history)
+- Core muss dafür an Datenobjekte weitergegeben werden
+- Datenobjekte führen Requests direkt auf der Core aus
+- Alle kennen Core 👎 
+- Core kennt wenig, fragt nur an 👍 
+- Datenobjekte entsprechen OOP 👍 
+
+Andere Option 1:
+- Core fragt für alle Datenobjekte selbst an
+- Core weiß zu viel 👎 
+- Datenobjekte müssen Core nicht kennen 👍 
+
+Andere Option 2:
+- Core gibt Event an `*Handler` weiter
+- Handler fragt Daten an
+- Core weiß von nichts 👍 
+- Datenobjekte wissen von nichts 👍 
+- UI müsste selbst Logik implementieren um Daten nachzuladen 👎 
