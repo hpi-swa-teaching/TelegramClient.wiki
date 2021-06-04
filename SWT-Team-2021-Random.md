@@ -25,3 +25,8 @@
 - Schedule sync zum pair Programming manchmal schwer
 
 - etwas bei user count und popup Aufwand unterschätzt, user store war etwas einfacher
+
+
+### Emojis:
+- font tabellen wieder entzerren (werden beim Import gesquashed)
+- TextMorphs mit Platzhaltern und ImageMorphs
