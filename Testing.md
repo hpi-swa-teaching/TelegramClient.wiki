@@ -1,5 +1,7 @@
 We have written several tests to ensure code quality and to detect possible infections. You can find our tests [here](https://github.com/hpi-swa-teaching/TelegramClient/tree/develop/packages/TelegramClient-Tests.package). 
 
+
+
 ## Testing with Test Data Center by Telegram
 ### Motivation
 We use the so-called _TDLib_ (C-library) to communicate with Telegram. By using it we want to ensure that everything works correctly and we have unterstood the usage of the _TDLib_. This is why we want to test it. But because of authentication-reasons (MFA) we are not able to automate tests by using a normal telegram account. Instead, we use the [Test Data Center](https://core.telegram.org/api/datacenter) provided by Telegram.
@@ -11,8 +13,55 @@ We use the following specification:
 `phonenumber: '9996621234'`
 `authenticationcode: '222222'`
 
-### Mock-Client
-An other option would be to create a Mock-Client that mimics interaction with TDLib. This would be more resource efficient, but does not completely simulate a real environment. We decided to always test using telegram test data center to verify our understanding of the TDLib interface. This turned out very useful in early stages but may be changed in further revisions of the project for faster testing.
+Note: the length of the authentication code is usually (?) not 5, as specified in the tdlib documentation. Instead, we found that you need a code of length 6.
 
-### Testing the UI
-We currently are not testing the UI yet, this will be a task for the next group. We focused on providing a well crafted Core to interact with, which is tested and provides a minimal UI. Also notice that the core is completely independent from the UI and could be changed easily.
+
+## How to Test
+There are 3 test packages.
+- TelegramClientTests-Core for testing the core package
+- TelegramClientTests-UI for testing the UI package
+- TelegramClientTests-Misc for sar file generation, linter tests and the static data used by all tests (TCTMMocks)
+
+### UI Testing
+There are two main ways to test UI features
+- Morphic Testing Framework
+- screenshot tests, compared by hash value.
+Both are supported by subclassing `TCTUTestCase`.
+
+For finding and interacting with UI elements or assertions, see `MTFMorphWrapper >> navigating`.
+
+
+### Core Testing
+Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
+
+
+## Mocking
+In order to test the Telegram Squeak code, some form of core is always needed. For that, we currently have 3 options:
+
+- **TestCore**: using a real core with full connection to Tdlib (test data center)
+- **MockTeleClient**: using a real core with a mocked tdlib connection that answers events such as specified by the test
+- **MockCore**: using a core without any client, responding with hardcoded data
+
+
+### TestCore
+Because connections to tdlib are expensive in time and subject to flood warnings (ddos protection), we decided to try and keep one tdlib core alive. For that, the TCTCCoreResource is used. To include it in a TestCase subclass, use this on class side:
+```
+resources
+	^ { TCTCCoreResource }
+```
+or inherit from `TCTCTdlibTestCase`. The actual resource instance can then be accessed with `TCTCCoreResource current`.
+
+
+### MockTeleClient
+To create a MockTeleClient, use `self core: (TCCCore newWithTeleClient: (TCTCMockTeleClient new)).`.
+
+We can imitate tdlib responses to requests by using `onRequestType:respond:` or `onRequestType:respondAll:`. When a request with a matching value for `@type` comes in, the tele client will the respond with the supplied json that got specified before by calling one of the methods. If the request had an extra attribute, the TeleClient will automatically match it in the answer.
+
+
+### MockCore
+This core does not create any requests nor a tdlib client. You can directly set the chats for instance, with
+```
+self core: TCTUMockCore new.
+self core chats: TCTMocks mockChats.
+```
+Mainly used for UI testing, when testing the core package is not the goal.
