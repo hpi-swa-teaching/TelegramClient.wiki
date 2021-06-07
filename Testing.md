@@ -26,10 +26,14 @@ There are 3 test packages.
 There are two main ways to test UI features
 - Morphic Testing Framework
 - screenshot tests, compared by hash value.
-Both are supported by subclassing `TCTUTestCase`.
 
-For finding and interacting with UI elements or assertions, see `MTFMorphWrapper >> navigating`.
+Both are supported by subclassing `TCTUTestCase`. For finding and interacting with UI elements or assertions, also see `MTFMorphWrapper >> navigating`.
 
+Because of bugfixes in morphic TableLayoutPolicy, screenshot tests should be marked as expected failures for the 5.2 pipeline. To do that, add     the test name like this:
+```
+expectedSqueak5_2Failures
+	^ #(#testMessageShrinksCorrectly)
+```
 
 ### Core Testing
 Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
