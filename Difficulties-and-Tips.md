@@ -24,3 +24,5 @@ In general you would use a seperate thread which runs in the background and rece
 * **Segfault when reopening the image**: Try deleting the current tdlib file. Now the image should open with some error message. Abandon it. Now you can safely put the tdlib back at its place or download it again.
 * **stuck on first authentication screen**: You might have another TCUTelegram instance alive in your image, try closing it before restarting.
 * **phone number is not accepted**: You can only log in some finite amount of times with the same phone each day. Try using a different phone number or telegram's testing data center supported by `TCTTestCore`. Also consider taking a break ;)
+
+7. A warning for developers: In commit bc4b05395ea1db6c49034960a23c81a03cf2e266 we split `-Tests` package into multiple smaller packages. This change will most likely result in hard to fix conflicts and you should proceed with caution (and maybe a second image) when checking out commits from before that commit. Same goes for switching from before-bc4b05395ea1db6c49034960a23c81a03cf2e266 to after-bc4b05395ea1db6c49034960a23c81a03cf2e266 commits.
