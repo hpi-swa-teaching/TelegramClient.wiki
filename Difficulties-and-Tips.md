@@ -30,7 +30,7 @@ In general you would use a seperate thread which runs in the background and rece
 
 We aimed for providing a stable Version of TelegramClient in Squeak for Ubuntu, Windows and MacOS, but had lots of difficulties under MacOS and decided to not provide official support for Mac as we have limited resources available.
 
-- Absolute paths are needed for FFI to access be able to write files under OS X. We didn't find reasons, but now absolute paths are created by default.
+- Absolute paths are needed for FFI and tdlib to be able to write files under OS X. We didn't find the root cause of that, but now absolute paths are created and used by default.
 - `external module not found` is the default under OS X. To solve the issue, edit `/Contents/Info.plist` and set `SqueakPluginsBuiltInOrLocalOnly` to false. This allows Squeak to access the library
 - When squeak quits unexpectedly, undo the change in the info.plist, open squeak, abandon the debugger and redo the plist change again
 
