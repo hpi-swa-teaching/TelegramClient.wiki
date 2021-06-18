@@ -81,3 +81,27 @@ Team 4 (1p):
   - divide
   - conquer (recursively call again)
   - merge
+
+
+let rec merge (values: int list) (left: int list) (right: int list) = 
+  if left.Length = 0 then values @ right
+  elif right.Length = 0 then values @ left
+  elif right.[0] <= left.[0] then 
+    merge (values @ [right.[0]]) (left) (right.Tail)
+  else
+    merge (values @ [left.[0]]) (left.Tail) (right)
+   
+let rec merge_sort (values : int list) =
+  if values.Length < 2 then values
+  else
+    let empty = []
+    let left = merge_sort values.[..(values.Length / 2 - 1)]
+    let right = merge_sort values.[(values.Length / 2)..]
+    merge empty left right
+
+let reverseList list = List.fold (fun acc elem -> elem::acc) [] list
+
+let values = reverseList [ 1..10 ]
+
+for i in (merge_sort values) do
+  printfn "%d" i
