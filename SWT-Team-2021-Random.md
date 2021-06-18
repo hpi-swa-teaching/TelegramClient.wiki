@@ -82,7 +82,7 @@ Team 4 (1p):
   - conquer (recursively call again)
   - merge
 
-
+### Team 2 code
 let rec merge (values: int list) (left: int list) (right: int list) = 
   if left.Length = 0 then values @ right
   elif right.Length = 0 then values @ left
