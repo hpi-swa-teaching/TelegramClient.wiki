@@ -51,3 +51,33 @@ Andere Option 2:
 - Core weiß von nichts 👍 
 - Datenobjekte wissen von nichts 👍 
 - UI müsste selbst Logik implementieren um Daten nachzuladen 👎 
+
+
+
+***
+### F# experimental pair programming:
+Task was to implement the following:
+- Merge Sort:
+  - divide
+  - conquer (recursively call again)
+  - merge
+- input (read from console)
+
+Team 1 (2p) after 59: (100%)
+- finished
+
+Team 2 (2p) after 59:
+- Merge:
+  - divide
+  - conquer (recursively call again)
+  - merge
+
+Team 3 (1p): ()
+- Merge:
+  - divide
+
+Team 4 (1p):
+- Merge buggy:
+  - divide
+  - conquer (recursively call again)
+  - merge
