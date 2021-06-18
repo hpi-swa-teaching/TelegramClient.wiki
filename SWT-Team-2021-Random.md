@@ -105,3 +105,40 @@ let values = reverseList [ 1..10 ]
 
 for i in (merge_sort values) do
   printfn "%d" i
+
+
+
+### Team 1 code
+let numberList = [| 4; 3; 2; 1 |]
+let numberList2 = [| 19; 2111; 32; 94; 45 |]
+
+let rec merge (a: array<int>) (b: array<int>) =
+        if a.Length = 0 then b
+        elif b.Length = 0 then a
+        elif a.[0] < b.[0] then (Array.append [| a.[0] |] (merge (a.[1..]) b))
+        else (Array.append [| b.[0] |] (merge a (b.[1..])))
+
+let rec mergeSort (a: array<int>) =
+        if a.Length < 2 then a
+        else (merge (mergeSort a.[.. ((a.Length/2)-1)]) (mergeSort a.[(a.Length/2) ..]))
+
+let rec readInput n =
+    if n = 0 then [||]
+    else
+      let inpString = System.Console.ReadLine()
+      let integer = System.Convert.ToInt32(inpString)
+      Array.append [| integer |] (readInput (n-1))
+
+
+[<EntryPoint>]
+let main argv =
+    let nString = System.Console.ReadLine()
+    let n = System.Convert.ToInt32(nString)
+
+    let numbers = readInput n
+
+    for num in mergeSort(numbers) do 
+            System.Console.Write(num)
+            System.Console.Write(" ")
+    System.Console.WriteLine("")
+    0 // Return an integer exit code
