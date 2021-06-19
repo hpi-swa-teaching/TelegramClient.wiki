@@ -38,3 +38,4 @@ In order to archive a consistent code style we set up this document to have a co
 
 * Use blocks instead of Symbols for methods like `aCollection do:`
 * Always think about using `when:send:to:` for communication between core and UI
+* To mark a method as a known failure (e.g. for Base64 images), write `"@linter-ignore"` as a comment on the second line of the method. All such methods will be ignored by linter tests that use `methodLinesDo`. That does not include all linter tests though.
