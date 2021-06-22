@@ -1,4 +1,4 @@
-We have written several tests to ensure code quality and to detect possible infections. You can find our tests [here](https://github.com/hpi-swa-teaching/TelegramClient/tree/develop/packages/TelegramClient-Tests.package). 
+We have written several tests to ensure code quality and to detect possible infections. You can find our tests [here](https://github.com/hpi-swa-teaching/TelegramClient/tree/develop/packages/TelegramClientTests-Core.package), [here](https://github.com/hpi-swa-teaching/TelegramClient/tree/develop/packages/TelegramClientTests-UI.package) and [here](https://github.com/hpi-swa-teaching/TelegramClient/tree/develop/packages/TelegramClientTests-Misc.package). 
 
 
 
@@ -38,6 +38,8 @@ expectedSqueak5_2Failures
 ### Core Testing
 Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
 
+If you want to test the actual tdlib API, consider using the eventLog of the TestCore.
+
 
 ## Mocking
 In order to test the Telegram Squeak code, some form of core is always needed. For that, we currently have 3 options:
@@ -55,6 +57,7 @@ resources
 ```
 or inherit from `TCTCTdlibTestCase`. The actual resource instance can then be accessed with `TCTCCoreResource current`.
 
+To write tests, it can be useful to make assertions over the incoming events from the tdlib and the order of that events. Because of that, the TestCore saves all incoming events in order. To query that log, see `loggedEventsSatisfying:` and `chronologicalPositionOf:` in TestCore.
 
 ### MockTeleClient
 To create a MockTeleClient, use `self core: (TCCCore newWithTeleClient: (TCTCMockTeleClient new)).`.
