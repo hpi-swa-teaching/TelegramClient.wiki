@@ -8,6 +8,7 @@ In order to archive a consistent code style we set up this document to have a co
 * All Names should be in Camel-Case, Parameter-Names should start with `a` or `an` (e.g. `aChatListItem`)
 * Temporary variables don't use `a`
 * Do not use hard-coded (magic) numbers in an expression
+* Acronyms like `JSON` or `ID` are spelled like `Json`and `Id` in the code
 
 ### Comments
 
@@ -35,6 +36,8 @@ In order to archive a consistent code style we set up this document to have a co
 
 * Only set and read instance variables by accessor methods
 * Accessor methods should have no other side effects, if you want side effects add an extra method, that calls the accessor and executes side effects
+* Try to limit the number of instance variables to less than ten, except for data-classes modeling the Telegram database
+* Put default values into a category `default values` on the class side and use `self class default<ValueName>` to get them
 
 ### Misc.
 
