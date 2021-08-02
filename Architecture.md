@@ -26,3 +26,24 @@ Furthermore TCCNullChat represents a chat that is behind every other chat and TC
 Whenever you create an new instance of `TCUTelegram` a `TCUAuthentication` is created to log you in. After you have logged in, or if your account has been logged in before, the window closes and an instance of `TCUMain` will be created, which is the main Telegram window. It comes with a `TCUHeaderBar` as well as a `TCUChatsList` and a `TCUChatWindow`. The chats list subscribes to events from `TCCChats` and redraws whenever the order of the chats changes. The chats window consists of a `TCUChatMessageList` which displays single messages in a chat (messages are stored in a collection in the chat data class in order). It always shows a fixed window of the messages in a chat, which shifts on scrolling.
 
 Notification are created directly in `TCUMain` when new messages arrive.
+
+
+### Dynamisches Nachladen von Daten
+- Datenklassen kennen core noch nicht, müssen aber Daten nachladen (Chat Members nachladen, Senders nachladen in Chat history)
+- Core muss dafür an Datenobjekte weitergegeben werden
+- Datenobjekte führen Requests direkt auf der Core aus
+- Alle kennen Core 👎 
+- Core kennt wenig, fragt nur an 👍 
+- Datenobjekte entsprechen OOP 👍 
+
+Andere Option 1:
+- Core fragt für alle Datenobjekte selbst an
+- Core weiß zu viel 👎 
+- Datenobjekte müssen Core nicht kennen 👍 
+
+Andere Option 2:
+- Core gibt Event an `*Handler` weiter
+- Handler fragt Daten an
+- Core weiß von nichts 👍 
+- Datenobjekte wissen von nichts 👍 
+- UI müsste selbst Logik implementieren um Daten nachzuladen 👎 
