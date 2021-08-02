@@ -28,7 +28,7 @@ Whenever you create an new instance of `TCUTelegram` a `TCUAuthentication` is cr
 Notification are created directly in `TCUMain` when new messages arrive.
 
 
-### Dynamisches Nachladen von Daten
+## Dynamisches Nachladen von Daten
 - Datenklassen kennen core noch nicht, müssen aber Daten nachladen (Chat Members nachladen, Senders nachladen in Chat history)
 - Core muss dafür an Datenobjekte weitergegeben werden
 - Datenobjekte führen Requests direkt auf der Core aus
