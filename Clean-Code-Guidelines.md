@@ -28,6 +28,8 @@ In order to archive a consistent code style we set up this document to have a co
 * Use a Cascade to send several messages to the same receiver
 * Only use parenthesis if necessary
 * For blocks do `objects do: [:anObject | anObject delete].`
+* Leave no trailing whitespaces at the end of lines or after the method
+* Leave no two consecutive empty lines in a method
 
 ### Instance Variables
 
