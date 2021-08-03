@@ -17,7 +17,7 @@ In general you would use a seperate thread which runs in the background and rece
 
 ***
 ## Error Handling
-### Some errors we encountered a lot
+### Some errors we encountered frequently
 * `external module not found`: Your tdlib file might not be in the right place, look at `FFIClient>>moduleName` for the correct place. If it's there, it might not be downloaded completely or have the wrong name. Also try restarting Squeak. If none of that works try building the library yourself with infos from [here](https://tdlib.github.io/td/build.html) (programming language must be C).
 * **errors with `ExternalLibraryFunction` or other FFI-Classes**: Your FFI-Version might not be supported. If you installed FFI by Squeak starting configuration or by the wrong command look in our [setup guide](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Setup-Guide).
 * **Segfault when reopening the image**: Try deleting the current tdlib file. Now the image should open with some error message. Abandon it. Now you can safely put the tdlib back at its place or download it again. Note: this might not work if the image automatically re-downloads the library on itself.
