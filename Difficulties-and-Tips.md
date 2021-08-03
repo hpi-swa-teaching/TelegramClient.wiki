@@ -1,4 +1,4 @@
-## Here some tips for the next group
+## Some Tips for Developers
 
 1. **Github-Workflow**
 First of all you have to create an issue to each change. This is splitted into a feature request or a bug request. While creating the issue we provide a template with further instructions. You have the possibility to tag the issue or to assign somebody to this issue. After creating the issue you have to link a branch to it. The default branches _"development"_ and _"master"_ are protected. This means that you are only able to commit code to a feature (or bug)- Branch. Use this naming-convention: feature/GH-{issue-nr.} or bugfix/GH-{issue-nr.}. <br><br>
@@ -14,6 +14,8 @@ Sar files may be generated manually, but it is advisable to build on our automat
 
 4. **Multithreading**
 In general you would use a seperate thread which runs in the background and received new messages from TDLib. FFI only supports one thread, so we had to use the `processor yield` function to switch between normal program execution and stopping the execution for a not noticeable amount of time to fetch new messages.
+
+In general, you should also use proper thread management tools like Semaphores and Mutexes. Occasionally, there can be hard-to-reproduce, hard-to-recognize and hard-to-fix bugs, that are most likely related to switching threads with bad timing. However, those bugs are infrequent, mostly due to the fact that there is no parallelism but only concurrency (i.e. only one thread can be active at a time).
 
 ***
 ## Error Handling
