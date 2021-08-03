@@ -15,18 +15,36 @@ Sar files may be generated manually, but it is advisable to build on our automat
 4. **Multithreading**
 In general you would use a seperate thread which runs in the background and received new messages from TDLib. FFI only supports one thread, so we had to use the `processor yield` function to switch between normal program execution and stopping the execution for a not noticeable amount of time to fetch new messages.
 
-5. **Other errors we encountered a lot**
+***
+## Error Handling
+### Some errors we encountered a lot
 * `external module not found`: Your tdlib file might not be in the right place, look at `FFIClient>>moduleName` for the correct place. If it's there, it might not be downloaded completely or have the wrong name. Also try restarting Squeak. If none of that works try building the library yourself with infos from [here](https://tdlib.github.io/td/build.html) (programming language must be C).
 * **errors with `ExternalLibraryFunction` or other FFI-Classes**: Your FFI-Version might not be supported. If you installed FFI by Squeak starting configuration or by the wrong command look in our [setup guide](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Setup-Guide).
-* **Segfault when reopening the image**: Try deleting the current tdlib file. Now the image should open with some error message. Abandon it. Now you can safely put the tdlib back at its place or download it again.
+* **Segfault when reopening the image**: Try deleting the current tdlib file. Now the image should open with some error message. Abandon it. Now you can safely put the tdlib back at its place or download it again. Note: this might not work if the image automatically re-downloads the library on itself.
 * **stuck on first authentication screen**: You might have another TCUTelegram instance alive in your image, try closing it before restarting.
 * **phone number is not accepted**: You can only log in some finite amount of times with the same phone each day. Try using a different phone number or telegram's testing data center supported by `TCTTestCore`. Also consider taking a break ;)
 
-6. **A warning for developers:** In commit [bc4b05395ea1db6c49034960a23c81a03cf2e266](https://github.com/hpi-swa-teaching/TelegramClient/commit/bc4b05395ea1db6c49034960a23c81a03cf2e266) we split the `-Tests` package into multiple smaller packages. This change will most likely result in hard to fix conflicts and you should proceed with caution (and maybe a second image) when checking out commits from before that commit. Same goes for switching from before-bc4b05395ea1db6c49034960a23c81a03cf2e266 to after-bc4b05395ea1db6c49034960a23c81a03cf2e266 commits.
+### The last resort
+> When everything else has failed you,  
+and your friends can't reproduce, too,  
+when images crash for no reason,  
+you need to get rid of the treason,  
+try running this last piece of magic,  
+for Squeaks object clean-up is tragic.  
+&nbsp;  
+_**An ancient HPI proverb**_
+
+
+```
+TCCCore allSubInstances do: [:e | (e respondsTo: #terminate) ifTrue: [e terminate] ifFalse: [e freeClient. e becomeForward: nil]]. TCUTelegram allInstancesDo: [:t | t delete]
+```
+
+### A warning for developers
+In commit [bc4b05395ea1db6c49034960a23c81a03cf2e266](https://github.com/hpi-swa-teaching/TelegramClient/commit/bc4b05395ea1db6c49034960a23c81a03cf2e266) we split the `-Tests` package into multiple smaller packages. This change will most likely result in hard to fix conflicts and you should proceed with caution (and maybe a second image) when checking out commits from before that commit. Same goes for switching from before-bc4b05395ea1db6c49034960a23c81a03cf2e266 to after-bc4b05395ea1db6c49034960a23c81a03cf2e266 commits.
 
 
 ***
-### Mac Setup Guide (unofficial)
+## Mac Setup Guide (unofficial)
 
 We aimed for providing a stable Version of TelegramClient in Squeak for Ubuntu, Windows and MacOS, but had lots of difficulties under MacOS and decided to not provide official support for Mac as we have limited resources available. However, part of our team did fully develop on Mac. We found the following workarounds:
 
