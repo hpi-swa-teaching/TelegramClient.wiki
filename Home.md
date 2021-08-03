@@ -3,7 +3,7 @@ TelegramClient is a **Squeak-Client** for the widely used Telegram-Messenger. It
 
 Have a look at already implemented [Features](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Features)
 
-*This Project is part of the "Softwaretechnik" Lecture 2020 at the Hasso Plattner Institute.*
+*This Project was part of the course "Softwaretechnik 1" at Hasso Plattner Institute in 2020 and 2021.*
 
 ## For Developers
 We put together some information to get stated easier with our repository and allow devs to dive into our code quicker:
