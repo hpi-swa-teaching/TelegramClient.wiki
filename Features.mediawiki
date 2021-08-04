@@ -49,5 +49,20 @@ We have implemented the following features in the TelegramClient so far (for mor
       <td>Logout</td>
       <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/79 #79]</td>
     </tr>
+    <tr>
+      <td>😎</td>
+      <td>Display Emojis</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/383 #383]</td>
+    </tr>
+    <tr>
+      <td>🖼</td>
+      <td>Display Images</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/390 #390]</td>
+    </tr>
+    <tr>
+      <td>ℹ</td>
+      <td>Show group description and members</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/344 #344], [https://github.com/hpi-swa-teaching/TelegramClient/issues/343 #343], [https://github.com/hpi-swa-teaching/TelegramClient/issues/347 #347]</td>
+    </tr>
   </tbody>
 </table>
