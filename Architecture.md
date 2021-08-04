@@ -8,18 +8,16 @@ We focused on the separation of UI and core, making the core reusable for a diff
 
 ## OS-dependant Classes
 
-The only classes that depend on a specific operating system are the three Subclasses of `TCCFFIClient`: `TCCLinuxClient`, `TCCWindowsClient` and `TCCMacClient`. The FFIClient can be used to generate a fitting subclass. `TCCTeleClient` is used as an abstraction of the FFI-methods and to keep an active handle to the current FFIClient. `TCCTeleClient>>send` is called by the core or any handlers to send calls to _TDLib_.
+The only classes that depend on a specific operating system are the three Subclasses of `TCCFFIClient`: `TCCLinuxClient`, `TCCWindowsClient` and `TCCMacClient`. The FFIClient can be used to generate a fitting subclass. `TCCTdlibClient` is used as an abstraction of the FFI-methods and to keep an active handle to the current FFIClient. `TCCTdlibClient>>send` is called by the core or any handlers to send calls to _TDLib_.
 
 ## Handlers
 
-For separation of concerns we split different parts of the logic into different _Handlers_, which are maintained by `TCCCore`. `AuthHandler` is used to send and handle events while authenticating. We use the `ChatHandler` for message sending and chats loading.
+For separation of concerns we split different parts of the logic into different _Handlers_, which are maintained by `TCCCore`. `AuthenticationHandler` is used to send and handle events while authenticating. We use the `ChatsHandler` for message sending and chats loading.
 
 ## Data Classes
 
 Another important part of our architecture are the data classes which are used as an abstraction to JSON objects. It stores received events in a `TCCEvent` and for sending calls an instance of `TCCRequest` is created.
 To store the most important objects of a messenger, we use TCCChat and TCCMessage data classes, which store all relevant attributes we currently support. These make dealing with chats and messages a lot easier especially the possibility to construct them directly from TDLib events. Chats are maintained in a `SortedCollection`-Subclass `TCCChats`, which keeps all chats in the order they are displayed. This collection triggers events whenever it changes and is thereby good object to subscribe in the UI.
-
-Furthermore TCCNullChat represents a chat that is behind every other chat and TCCNullMessage is used in every chat to mark the last message, when there are no messages loaded yet. This makes working with cases such as empty chats easier and serves as an abstraction behind some parameter specifications from TDLib.
 
 ## UI-Architecture
 
@@ -27,23 +25,35 @@ Whenever you create an new instance of `TCUTelegram` a `TCUAuthentication` is cr
 
 Notification are created directly in `TCUMain` when new messages arrive.
 
+## Dynamic loading of data
 
-## Dynamisches Nachladen von Daten
-- Datenklassen kennen core noch nicht, müssen aber Daten nachladen (Chat Members nachladen, Senders nachladen in Chat history)
-- Core muss dafür an Datenobjekte weitergegeben werden
-- Datenobjekte führen Requests direkt auf der Core aus
-- Alle kennen Core 👎 
-- Core kennt wenig, fragt nur an 👍 
-- Datenobjekte entsprechen OOP 👍 
+Every data object that has to dynamically request data has to know the running `TCCCore` as every event gets sent and received through it. The data object can benefit from other core objects that might already implement how to request the desired data.
 
-Andere Option 1:
-- Core fragt für alle Datenobjekte selbst an
-- Core weiß zu viel 👎 
-- Datenobjekte müssen Core nicht kennen 👍 
+Here are some considerations we had when deciding for this solution.
 
-Andere Option 2:
-- Core gibt Event an `*Handler` weiter
-- Handler fragt Daten an
-- Core weiß von nichts 👍 
-- Datenobjekte wissen von nichts 👍 
-- UI müsste selbst Logik implementieren um Daten nachzuladen 👎 
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>Pro</th>
+      <th>Con</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Data objects operate on the core directly</td>
+      <td><ul><li>core does not know much and just sends out the requests</li><li>corresponds to OOP</li></ul></td>
+      <td><ul><li>every data object knows the core</li></ul></td>
+    </tr>
+    <tr>
+      <td>Core requests desired data for every data object on its own</td>
+      <td><ul><li>data objects dont have to know core</li></ul></td>
+      <td><ul><li>core has to know very much</li></ul></td>
+    </tr>
+    <tr>
+      <td>Core passes event to the corresponding handler</td>
+      <td><ul><li>core does not know much</li><li>data objects dont know much</li></ul></td>
+      <td><ul><li>UI has to implement logic for loading data</li></ul></td>
+    </tr>
+  </tbody>
+</table>
