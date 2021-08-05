@@ -6,7 +6,7 @@ Have a look at already implemented [Features](https://github.com/hpi-swa-teachin
 *This Project was part of the course "Softwaretechnik 1" at Hasso Plattner Institute in 2020 and 2021.*
 
 ## For Developers
-We put together some information and guidelines to help you get an overview, dive into the code, debug errors or setup the project.
+We have put together some information and guidelines to help you get an overview, dive into the code, debug errors or setup the project. Please, do not hesitate to contribute to the wiki and add more tips.
 
 * [Architecture](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Architecture)
 * [Clean Code Guidelines](https://github.com/hpi-swa-teaching/TelegramClient/wiki/Clean-Code-Guidelines)
