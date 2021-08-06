@@ -59,3 +59,7 @@ Here are some considerations we had when deciding for this solution.
     </tr>
   </tbody>
 </table>
+
+## Emojis 😀
+
+The TelegramClient uses its own static parsing code to decode emoji references in messages. Since Squeak uses UTF-16 as its character encoding, we first have to reencode the whole text to Unicode to extract meaningful codepoints. Luckily there exists Squeak-native-code for this. Furthermore emoji-references do not encode the given character-sequence's length. This is a problem as emoji-symbols are composed of multiple characters, e.g. the pride flag emoji (🏳️‍🌈) consists of the symbol for a flag, a so called *ZERO WIDTH JOINER* and the rainbow-emoji. This means that we need to check emoji-character-sequences (also known as `runs` in the code) for all possible lengths (currently <= 10). Another problem with emojis is the lack of standardization in encoding them. This leads to different encodings on different devices, operating systems and applications. One very noticeable deviation for us was the amount of *VARIATION SELECTOR-16* characters, which lead us to completely strip them from emoji-character-sequences. Finally to display emoji-characters we use the open-source Icons from [OpenMoji](https://openmoji.org/). Concluding, we are aware that this method of parsing emoji is currently very naïve and can be improved drastically in performance and code style.
