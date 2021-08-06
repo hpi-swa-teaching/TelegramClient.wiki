@@ -7,7 +7,7 @@ We have written several tests to ensure code quality and to detect possible infe
 We use the so-called _TDLib_ (C-library) to communicate with Telegram. By using it we want to ensure that everything works correctly and we have unterstood the usage of the _TDLib_. This is why we want to test it. But because of authentication-reasons (MFA) we are not able to automate tests by using a normal telegram account. Instead, we use the [Test Data Center](https://core.telegram.org/api/datacenter) provided by Telegram.
 
 ### Test Data Center
-Telegram uses serveral datacenters to manage their data. One of them is a datacenter which is used for development reasons. It accepts specific pairs of phone number and authentication code which will not change. With these codes you will be able to automate your tests.
+Telegram uses several datacenters to manage their data. One of them is a datacenter which is used for development reasons. It accepts specific pairs of phone number and authentication code which will not change. With these codes you will be able to automate your tests.
 
 We use the following specification:
 `phonenumber: '9996621234'`
@@ -18,9 +18,9 @@ Note: the length of the authentication code is usually (?) not 5, as specified i
 
 ## How to Test
 There are 3 test packages.
-- TelegramClientTests-Core for testing the core package
-- TelegramClientTests-UI for testing the UI package
-- TelegramClientTests-Misc for sar file generation, linter tests and the static data used by all tests (TCTMMocks)
+- `TelegramClientTests-Core` for testing the core package
+- `TelegramClientTests-UI` for testing the UI package
+- `TelegramClientTests-Misc` for sar file generation, linter tests and the static data used by all tests (`TCTMMocks`)
 
 ### UI Testing
 There are two main ways to test UI features
@@ -34,6 +34,7 @@ Because of bugfixes in morphic TableLayoutPolicy, screenshot tests should be mar
 expectedSqueak5_2Failures
 	^ #(#testMessageShrinksCorrectly)
 ```
+<!-- test -->
 
 ### Core Testing
 Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
