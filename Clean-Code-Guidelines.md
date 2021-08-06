@@ -8,7 +8,7 @@ In order to archive a consistent code style we set up this document to have a co
 * All Names should be in Camel-Case, Parameter-Names should start with `a` or `an` (e.g. `aChatListItem`)
 * Temporary variables don't use `a`
 * Do not use hard-coded (magic) numbers in an expression
-* Acronyms like `JSON` or `ID` are spelled like `Json`and `Id` in the code
+* Acronyms like `JSON` or `ID` are spelled like `Json` and `Id` in the code
 
 ### Comments
 
