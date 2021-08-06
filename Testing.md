@@ -34,7 +34,7 @@ Because of bugfixes in morphic TableLayoutPolicy, screenshot tests should be mar
 expectedSqueak5_2Failures
 	^ #(#testMessageShrinksCorrectly)
 ```
-*5.2 was dropped in 669655978984ee17e924e68c453a1c5faf55e694*
+*5.2 was dropped in [669655978984ee17e924e68c453a1c5faf55e694](https://github.com/hpi-swa-teaching/TelegramClient/commit/669655978984ee17e924e68c453a1c5faf55e694)*
 
 ### Core Testing
 Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
@@ -45,13 +45,13 @@ If you want to test the actual tdlib API, consider using the eventLog of the Tes
 ## Mocking
 In order to test the Telegram Squeak code, some form of core is always needed. For that, we currently have 3 options:
 
-- **TestCore**: using a real core with full connection to Tdlib (test data center)
+- **TestCore**: using a real core with full connection to tdlib (test data center)
 - **MockTeleClient**: using a real core with a mocked tdlib connection that answers events such as specified by the test
 - **MockCore**: using a core without any client, responding with hardcoded data
 
 
 ### TestCore
-Because connections to tdlib are expensive in time and subject to flood warnings (ddos protection), we decided to try and keep one tdlib core alive. For that, the TCTCCoreResource is used. To include it in a TestCase subclass, use this on class side:
+Because connections to tdlib are expensive in time and subject to flood warnings (ddos protection), we decided to try and keep one tdlib core alive. For that, the `TCTCCoreResource` is used. To include it in a `TestCase` subclass, use this on class side:
 ```
 resources
 	^ { TCTCCoreResource }
@@ -63,7 +63,7 @@ To write tests, it can be useful to make assertions over the incoming events fro
 ### MockTeleClient
 To create a MockTeleClient, use `self core: (TCCCore newWithTeleClient: (TCTCMockTeleClient new)).`.
 
-We can imitate tdlib responses to requests by using `onRequestType:respond:` or `onRequestType:respondAll:`. When a request with a matching value for `@type` comes in, the tele client will the respond with the supplied json that got specified before by calling one of the methods. If the request had an extra attribute, the TeleClient will automatically match it in the answer.
+We can imitate tdlib responses to requests by using `onRequestType:respond:` or `onRequestType:respondAll:`. When a request with a matching value for `@type` comes in, the tele client will the respond with the supplied JSON that got specified before by calling one of the methods. If the request had an extra attribute, the TeleClient will automatically match it in the answer.
 
 
 ### MockCore
