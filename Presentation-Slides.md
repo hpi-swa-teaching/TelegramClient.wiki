@@ -1,3 +1,4 @@
 This page is a collection of the slides for the presentation of this project. Feel free to upload your slides too!
 
 * [2020](files/slides_2020.pdf)
+* [2021](files/slides_2021.pdf)
