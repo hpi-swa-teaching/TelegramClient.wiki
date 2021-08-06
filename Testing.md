@@ -34,7 +34,7 @@ Because of bugfixes in morphic TableLayoutPolicy, screenshot tests should be mar
 expectedSqueak5_2Failures
 	^ #(#testMessageShrinksCorrectly)
 ```
-*5.2 was dropped in [669655978984ee17e924e68c453a1c5faf55e694](https://github.com/hpi-swa-teaching/TelegramClient/commit/669655978984ee17e924e68c453a1c5faf55e694)*
+*support for 5.2 was dropped in [669655978984ee17e924e68c453a1c5faf55e694](https://github.com/hpi-swa-teaching/TelegramClient/commit/669655978984ee17e924e68c453a1c5faf55e694)*
 
 ### Core Testing
 Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
