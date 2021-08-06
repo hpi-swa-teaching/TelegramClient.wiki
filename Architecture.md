@@ -54,7 +54,7 @@ Here are some considerations we had when deciding for this solution.
     </tr>
     <tr>
       <td>Core passes event to the corresponding handler</td>
-      <td><ul><li>core does not know much</li><li>data objects dont know much</li></ul></td>
+      <td><ul><li>core does not know much</li><li>data objects don't know much</li></ul></td>
       <td><ul><li>UI has to implement logic for loading data</li></ul></td>
     </tr>
   </tbody>
