@@ -34,7 +34,7 @@ Because of bugfixes in morphic TableLayoutPolicy, screenshot tests should be mar
 expectedSqueak5_2Failures
 	^ #(#testMessageShrinksCorrectly)
 ```
-<!-- test -->
+*5.2 was dropped in 669655978984ee17e924e68c453a1c5faf55e694*
 
 ### Core Testing
 Depending on the tested feature, decide on a fitting mock. Real tdlib connections are pretty slow, which is why the other kinds of mocks are offered (see below).
