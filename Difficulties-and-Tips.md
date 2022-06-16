@@ -19,7 +19,7 @@ In general, you should also use proper thread management tools like Semaphores a
 
 ## Performance issues and Developer Mode
 
-If you have a lot of chats, opening telegram might take a while and slow down the developement process. To speed up the performance you can enable the `devMode` which currently disables profile pictures. The `devMode` variable can be found in the class `TCUTelegram`.
+If you have a lot of chats, opening telegram might take a while and slow down the developement process. To speed up the performance you can enable the `devMode` which disables profile pictures. The `devMode` variable can be found in the class `TCUTelegram`.
 
 ***
 ## Error Handling
