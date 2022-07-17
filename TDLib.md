@@ -1,12 +1,13 @@
 ## Overview
-[TDLib](https://core.telegram.org/tdlib) (Telegram Database Library) is a cross-platform, fully functional Telegram client. It is a C-Library which can be used in Squeak via FFI.
+The Telegram-Client is built on the Telegram Database Library ([TDLib](https://core.telegram.org/tdlib)) which provides access to the Telegram API via a JSON interface. The library binaries are downloaded automatically when starting TelegramClient for the first time in an image. 
 
-In order to use and develop the TelegramClient you need the TDLib binaries in your squeak image. To download the binaries, please go ahead and build the binaries for your System.
-
-## Building TDLib
-TDLib build instructions are available on their [Github page](https://github.com/tdlib/td). There is also a build instruction generator available which was the basis for our workflow. Check it out [here](https://tdlib.github.io/td/build.html). Alternatively use the [Github Pipelines](https://github.com/hpi-swa-teaching/tdlib) we set up and modify them according to newer build instructions for successive TDLib versions. We currently release at tag 1.6.0.
-
-## Notes on TDLib
-The Telegram-Client is build on the Telegram Database Library which provides access to Telegram API via a JSON-Interface.
-We include TDLib in our project and can access it with Squeak FFI, in turn allowing us to access the Telegram API via a JSON-Interface.
-Once this project concludes there will be a need for the next group to aquire a new [API key](https://core.telegram.org/api/obtaining_api_id).
+## Migrating to a new version
+We set up a [repository](https://github.com/hpi-swa-teaching/tdlib) that uses GitHub actions to build TDLib. To migrate to a new version, do the following:
+- Create a pull request on the tdlib repository and update all version numbers in the build scripts, like [here](https://github.com/hpi-swa-teaching/tdlib/pull/4/files), check that the build is green and merge into master.
+- Download the artifacts from the pipeline run on master.
+- Create a new release with tag `v1.X.Y` and upload the following release artifacts:
+    - `libtdjson.so.1.X.Y` (Linux)
+    - `libtdjson.1.X.Y.dylib` (MacOS)
+    - zip all four libraries from the `bin/` folder `tdlib-1.X.Y.zip` (Windows)
+- Update `TCCFFIClient>>tdlibVersion` to the new version tag.
+- Create a PR and run automatic and manual tests on all platforms.
