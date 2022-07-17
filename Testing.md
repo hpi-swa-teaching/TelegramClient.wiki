@@ -10,11 +10,8 @@ We use the so-called _TDLib_ (C-library) to communicate with Telegram. By using 
 Telegram uses several datacenters to manage their data. One of them is a datacenter which is used for development reasons. It accepts specific pairs of phone number and authentication code which will not change. With these codes you will be able to automate your tests.
 
 We use the following specification:
-`phonenumber: '9996621234'`
-`authenticationcode: '222222'`
-
-Note: the length of the authentication code is usually (?) not 5, as specified in the tdlib documentation. Instead, we found that you need a code of length 6.
-
+`phonenumber: '9996612345'`
+`authenticationcode: '11111'`
 
 ## How to Test
 There are 3 test packages.
