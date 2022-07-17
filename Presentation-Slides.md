@@ -2,3 +2,4 @@ This page is a collection of the slides for the presentation of this project. Fe
 
 * [2020](files/slides_2020.pdf)
 * [2021](files/slides_2021.pdf)
+* [2022](https://github.com/hpi-swa-teaching/TelegramClient/files/9127214/SWT_Telegram_Gruppe11.pdf)
