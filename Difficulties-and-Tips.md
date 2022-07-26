@@ -17,9 +17,6 @@ In general you would use a separate thread which runs in the background and rece
 
 In general, you should also use proper thread management tools like Semaphores and Mutexes. Occasionally, there can be hard-to-reproduce, hard-to-recognize and hard-to-fix bugs, that are most likely related to switching threads with bad timing. However, those bugs are infrequent, mostly due to the fact that there is no parallelism but only concurrency (i.e. only one thread can be active at a time).
 
-## Performance issues and Developer Mode
-
-If you have a lot of chats, opening Telegram might take a while and slow down the development process. To speed up the performance you can enable the `devMode` which disables profile pictures. The `devMode` variable can be found in the class `TCUTelegram`.
 
 ***
 ## Error Handling
