@@ -25,6 +25,13 @@ Whenever you create an new instance of `TCUTelegram` a `TCUAuthentication` is cr
 
 Notification are created directly in `TCUMain` when new messages arrive.
 
+## Jumping to referenced Messages
+
+Whenever you jump to a referenced message, then the message was either loaded individually or already inserted in the list of messages. In the last case, we can jump to the message. Otherwise, the application generates an instance of `MessageRequest`, which runs a block when the referenced message was loaded - in this case jumping to the loaded message. Additionally, the application loads old messages in reversed order of appearance and checks whether the new bunch of messages contains the referenced one.
+
+![Architecture](files/click-on-reply.png)
+![Architecture](files/receive-requested-messages.png)
+
 ## Dynamic loading of data
 
 Every data object that has to dynamically request data has to know the running `TCCCore` as every event gets sent and received through it. The data object can benefit from other core objects that might already implement how to request the desired data.
