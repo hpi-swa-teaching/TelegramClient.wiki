@@ -64,5 +64,15 @@ We have implemented the following features in the TelegramClient so far (for mor
       <td>Show group description and members</td>
       <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/344 #344], [https://github.com/hpi-swa-teaching/TelegramClient/issues/343 #343], [https://github.com/hpi-swa-teaching/TelegramClient/issues/347 #347]</td>
     </tr>
+    <tr>
+      <td>↩</td>
+      <td>Reference an old message</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/476 #476], [https://github.com/hpi-swa-teaching/TelegramClient/issues/470 #470], [https://github.com/hpi-swa-teaching/TelegramClient/issues/468 #468], [https://github.com/hpi-swa-teaching/TelegramClient/issues/478 #478]</td>
+    </tr>
+    <tr>
+      <td>🖼</td>
+      <td>Show profile pictures</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/484 #484]</td>
+    </tr>
   </tbody>
 </table>
