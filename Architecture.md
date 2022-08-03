@@ -2,8 +2,6 @@
 We aimed a MVVM architecture, requiring that there are no references from models to the view layer. Take a look at our detailed architecture model:
 ![Architecture](files/architecture.png)
 
-You can find the diagram for editing and updating here: [DrawIO](https://drive.google.com/file/d/1G1v3pTwa1QH6zXxtoL1yo818uFMziIb_/view?usp=sharing)
-
 ## Relation between Core and UI
 
 We focused on the separation of UI and core, making the core reusable for a different interface. Notice that there are only very few links between UI-Classes and classes from the Core-package. Those relations are implemented by using an _Observer-Pattern_ via `when:send:to:`. The core triggers messages whenever events happen, that a user might find interesting. A UI subscribes to the messages it wants to handle and implements the displaying logic.
