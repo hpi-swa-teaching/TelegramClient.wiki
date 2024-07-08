@@ -56,8 +56,8 @@ We have implemented the following features in the TelegramClient so far (for mor
     </tr>
     <tr>
       <td>🖼</td>
-      <td>Display Images</td>
-      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/390 #390]</td>
+      <td>Display and send Images</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/390 #390], [https://github.com/hpi-swa-teaching/TelegramClient/issues/571 #571]</td>
     </tr>
     <tr>
       <td>ℹ</td>
@@ -76,18 +76,33 @@ We have implemented the following features in the TelegramClient so far (for mor
     </tr>
     <tr>
       <td>🖼️</td>
-      <td>See, choose and send static sticker</td>
+      <td>Display, choose and send static sticker</td>
       <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/556 #556], [https://github.com/hpi-swa-teaching/TelegramClient/issues/558 #558]
           [https://github.com/hpi-swa-teaching/TelegramClient/issues/560 #560], [https://github.com/hpi-swa-teaching/TelegramClient/issues/563 #563], 
           [https://github.com/hpi-swa-teaching/TelegramClient/issues/572 #572]</td>
     </tr>
     <tr>
+      <td>:) 😊</td>
+      <td>Display emoji as substitute for an animated sticker</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/564 #564]</td>
+    </tr>
+    <tr>
       <td>🙋</td>
-      <td>See, participate, create and send polls</td>
+      <td>Display, participate, create and send polls</td>
       <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/562 #562], [https://github.com/hpi-swa-teaching/TelegramClient/issues/565 #565],
           [https://github.com/hpi-swa-teaching/TelegramClient/issues/569 #569], [https://github.com/hpi-swa-teaching/TelegramClient/issues/573 #573], 
           [https://github.com/hpi-swa-teaching/TelegramClient/issues/574 #574], [https://github.com/hpi-swa-teaching/TelegramClient/issues/575 #575], 
           [https://github.com/hpi-swa-teaching/TelegramClient/issues/576 #576] </td>
+    </tr>
+    <tr>
+      <td>🎬</td>
+      <td>view and send videos</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/567 #567], [https://github.com/hpi-swa-teaching/TelegramClient/issues/570 #570]</td>
+    </tr>
+    <tr>
+      <td>📄</td>
+      <td>view, download and send documents</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/568 #568], [https://github.com/hpi-swa-teaching/TelegramClient/issues/577 #577], [https://github.com/hpi-swa-teaching/TelegramClient/issues/578 #578]</td>
     </tr>
   </tbody>
 </table>
