@@ -82,7 +82,7 @@ We have implemented the following features in the TelegramClient so far (for mor
           [https://github.com/hpi-swa-teaching/TelegramClient/issues/572 #572]</td>
     </tr>
     <tr>
-      <td>:) 😊</td>
+      <td>:)</td>
       <td>Display emoji as substitute for an animated sticker</td>
       <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/564 #564]</td>
     </tr>
