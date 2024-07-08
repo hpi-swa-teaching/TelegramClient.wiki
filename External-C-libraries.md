@@ -7,14 +7,14 @@ These libraries are accessed via Squeak's [Foreign Function Interface](https://w
 ## Computing Module Names
 Instead of providing the `module` parameter in the `cdecl` pragma, you can also implement the `moduleName` message to return the appropriate string. This becomes especially handy when aiming for compatibility with different operating environments. The `moduleName` message must be implemented on class side, while the FFI calls must be instance messages. Otherwise, the `moduleName` message will not be utilized by FFI.
 
-## Dynamic libraries only
+## Dynamic Libraries only
 FFI only supports dynamically linked shared libraries. For example, the standard LibWebP binaries provided by Google are statically linked, i.e. they are meant to be included in the final executable. Therefore, the library needs to be manually compiled targeting for a shared library. Using CMake, this can be achieved by including the `-DBUILD_SHARED_LIBS=ON` command line option when configuring the build directly. You can use [dumpbin](https://learn.microsoft.com/en-us/cpp/build/reference/dumpbin-options?view=msvc-170) and [nm](https://linux.die.net/man/1/nm) to inspect the resulting object files.
 
-## Linker shenanigans
+## Linker Shenanigans
 * **Windows**: The linker ignores full paths in `moduleName` message and searches in predefined folders only, including the Resources folder. Place your binaries there.
 * **Unix-like Systems**: The linker loads libraries from directories defined in the `LD_LIBRARY_PATH` environment variable (or `DYLD_LIBRARY_PATH` for Mac), which does not include the `Resources` folder by default. However, it will find the library if you provide the full path in `moduleName`.
 
 To ensure compatibility across both Windows and Unix, place binaries in the `Resources` folder and return the full path in `moduleName`.
 
-## Dependencies of external libraries
+## Dependencies of External Libraries
 If your shared libraries have dependencies themselves (e.g. `libwebp` depends on `libsharpyuv`), they are subject to the linker shenanigans, too. On Windows, this can easily the solved by placing them in the `Resources` directory, too. However, Unix still won't load from that directory by default. To address this, include the `rpath` parameter in the object file during compilation to instruct the linker to search additional locations. Set `rpath=$ORIGIN` to make the linker search in the same directory as the shared library. Enable this functionality using CMake with the options `-DCMAKE_INSTALL_RPATH=\$ORIGIN -DCMAKE_BUILD_RPATH_USE_ORIGIN=ON`.
