@@ -71,8 +71,23 @@ We have implemented the following features in the TelegramClient so far (for mor
     </tr>
     <tr>
       <td>🖼</td>
-      <td>Show profile pictures</td>
-      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/484 #484]</td>
+      <td>Show profile pictures, also in info screen</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/484 #484], [https://github.com/hpi-swa-teaching/TelegramClient/issues/555 #555]</td>
+    </tr>
+    <tr>
+      <td>🖼️</td>
+      <td>See, choose and send static sticker</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/556 #556], [https://github.com/hpi-swa-teaching/TelegramClient/issues/558 #558]
+          [https://github.com/hpi-swa-teaching/TelegramClient/issues/560 #560], [https://github.com/hpi-swa-teaching/TelegramClient/issues/563 #563], 
+          [https://github.com/hpi-swa-teaching/TelegramClient/issues/572 #572]</td>
+    </tr>
+    <tr>
+      <td>🙋</td>
+      <td>See, participate, create and send polls</td>
+      <td>[https://github.com/hpi-swa-teaching/TelegramClient/issues/562 #562], [https://github.com/hpi-swa-teaching/TelegramClient/issues/565 #565],
+          [https://github.com/hpi-swa-teaching/TelegramClient/issues/569 #569], [https://github.com/hpi-swa-teaching/TelegramClient/issues/573 #573], 
+          [https://github.com/hpi-swa-teaching/TelegramClient/issues/574 #574], [https://github.com/hpi-swa-teaching/TelegramClient/issues/575 #575], 
+          [https://github.com/hpi-swa-teaching/TelegramClient/issues/576 #576] </td>
     </tr>
   </tbody>
 </table>
