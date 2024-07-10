@@ -1,6 +1,7 @@
 # Architecture Overview
 We aimed a MVVM architecture, requiring that there are no references from models to the view layer. Take a look at our detailed architecture model:
 ![architecture](files/architecture.png)
+![architecture](https://github.com/hpi-swa-teaching/TelegramClient/assets/114512101/e885a720-449f-4aa6-8fe2-151b4b8518eb)
 
 ## Relation between Core and UI
 
