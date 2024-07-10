@@ -1,6 +1,6 @@
 # Architecture Overview
 We aimed a MVVM architecture, requiring that there are no references from models to the view layer. Take a look at our detailed architecture model:
-![Architecture](files/architecture.png)
+![architecture](files/architecture.png)
 
 ## Relation between Core and UI
 
