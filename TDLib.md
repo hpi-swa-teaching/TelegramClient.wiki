@@ -11,3 +11,6 @@ We set up a [repository](https://github.com/hpi-swa-teaching/tdlib) that uses Gi
     - zip all four libraries from the `bin/` folder `tdlib-1.X.Y.zip` (Windows)
 - Update `TCCFFIClient>>tdlibVersion` to the new version tag.
 - Create a PR and run automatic and manual tests on all platforms.
+
+## Maintanance Needed - Updating TDLib
+In the last week of the previous iteration, Telegram decided to disable login with the version of TDLib that was currently in use (1.8.0). In order to return to a functional state, it is needed to update to a recent version, which involves refactoring to handle changes in the underlying data structure returned by TDLib. Example GitHub workflows for compiling 1.8.31 can be found here: https://github.com/TebbeUbben/tdlib/tree/main. A good starting point is to modify TCCAuthenticationHandler#setTdlibParams by moving all the elements in the parameters object to the root of the JSON structure. *Group13 Swt 2024*
